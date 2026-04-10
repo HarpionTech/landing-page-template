@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçoForja | Masterpiece</title>
+    <meta name="description" content="Facas artesanais forjadas com maestria. Cada lâmina carrega séculos de tradição e a alma do fogo.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Montserrat:wght@100;300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="preloader" id="preloader">
+        <div class="preloader-text">AÇOFORJA</div>
+        <div class="loading-bar"></div>
+    </div>
+
+    <div class="cursor" id="cursor"></div>
+
+    <canvas id="canvas-embers"></canvas>
+
+    <div class="content-wrapper">
+        <header>
+            <div class="logo">AF</div>
+            <button class="menu-toggle hover-target" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </header>
+
+        <nav class="side-nav" id="sideNav">
+            <a href="#filosofia" class="hover-target">O Crisol</a>
+            <a href="#processo" class="hover-target">Mestria</a>
+            <a href="#acervo" class="hover-target">Acervo</a>
+            <a href="#contato" class="hover-target">Aquisição</a>
+        </nav>
+
+        <!-- HERO com imagem de fundo de forja -->
+        <section class="hero">
+            <div class="hero-bg" style="background-image: url('images/hero_bg_1775851345520.png');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="title-wrapper reveal">
+                    <h1>AÇOFORJA</h1>
+                </div>
+                <p class="reveal" style="transition-delay: 0.2s;">Sinta o Peso do Destino</p>
+                <div class="magnetic-btn-wrapper reveal" style="transition-delay: 0.4s;">
+                    <a href="#acervo" class="btn-forge hover-target magnetic">Desvendar Acervo</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+
+        <!-- FILOSOFIA com imagem do forjador -->
+        <section class="philosophy" id="filosofia">
+            <div class="philosophy-grid">
+                <div class="philosophy-visual reveal">
+                    <div class="philosophy-img-wrapper">
+                        <img src="images/master_blacksmith_1775849518696.png" alt="Mestre forjador trabalhando o aço incandescente" loading="lazy">
+                        <div class="philosophy-img-glow"></div>
+                    </div>
+                </div>
+                <div class="philosophy-text reveal" style="transition-delay: 0.2s;">
+                    <span class="section-label">Filosofia</span>
+                    <h2>Onde o Fogo<br>Encontra a Alma</h2>
+                    <p>Cada lâmina que deixa nossa forja carrega consigo séculos de tradição, centenas de horas de trabalho e a convicção inabalável de que uma faca não é apenas uma ferramenta — é uma extensão da mão que a empunha.</p>
+                    <p>Trabalhamos apenas sob encomenda. Não existem prateleiras, não existem estoques. Existe o aço, o fogo, e a paciência de quem entende que a perfeição não aceita pressa.</p>
+                </div>
+            </div>
+            <div class="philosophy-stats reveal" style="transition-delay: 0.3s;">
+                <div class="stat">
+                    <span class="stat-number" data-target="400">0</span>
+                    <span class="stat-label">Dobras no Aço Damasco</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="72">0</span>
+                    <span class="stat-label">Horas por Lâmina</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Anos de Mestria</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESSO com imagens em cada etapa -->
+        <section class="process" id="processo">
+            <h2 class="section-title reveal">A Forja</h2>
+            <div class="process-timeline">
+                <div class="process-step reveal">
+                    <div class="step-img">
+                        <img src="images/obsidian_chef_1775849319908.png" alt="Barras de aço bruto" loading="lazy">
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3>Seleção do Aço</h3>
+                    <p>Cada barra de aço é inspecionada à mão. Utilizamos aço carbono de alta pureza e ligas especiais para damasco, importadas diretamente de mestres siderúrgicos.</p>
+                </div>
+                <div class="process-step reveal" style="transition-delay: 0.15s;">
+                    <div class="step-img">
+                        <img src="images/philosophy_forger_1775851368947.png" alt="Aço incandescente sendo martelado" loading="lazy">
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3>Forjamento</h3>
+                    <p>O aço é aquecido a 1.200°C e moldado sob marteladas precisas. No damasco, as camadas são dobradas repetidamente até formarem padrões únicos e irrepetíveis.</p>
+                </div>
+                <div class="process-step reveal" style="transition-delay: 0.3s;">
+                    <div class="step-img">
+                        <img src="images/honyaki_fenix_1775849381782.png" alt="Lâmina sendo temperada em óleo" loading="lazy">
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3>Têmpera & Revenimento</h3>
+                    <p>O mergulho no óleo define a dureza final. O revenimento subsequente equilibra rigidez e flexibilidade — a diferença entre uma lâmina que corta e uma que perdura.</p>
+                </div>
+                <div class="process-step reveal" style="transition-delay: 0.45s;">
+                    <div class="step-img">
+                        <img src="images/ragnarok_cleaver_1775849401424.png" alt="Polimento e acabamento final da lâmina" loading="lazy">
+                    </div>
+                    <div class="step-number">04</div>
+                    <h3>Acabamento</h3>
+                    <p>Polimento espelhado, afiação em pedra natural japonesa e montagem da empunhadura em madeiras nobres. Cada detalhe é uma declaração de compromisso.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVIDER: textura de damasco -->
+        <div class="img-divider img-divider--tall reveal">
+            <img src="images/obsidian_chef_1775849319908.png" alt="Padrão de aço damasco em close-up" loading="lazy">
+            <div class="img-divider-overlay"></div>
+            <div class="img-divider-text">
+                <span>Cada padrão é único. Cada lâmina, irrepetível.</span>
+            </div>
+        </div>
+
+        <!-- ACERVO -->
+        <section class="collection" id="acervo">
+            <h2 class="section-title reveal">Legado Forjado</h2>
+
+            <div class="product-row reveal">
+                <div class="product-img" style="background-image: url('images/obsidian_chef_1775849319908.png');"></div>
+                <div class="product-info">
+                    <span class="product-tag">Edição Limitada</span>
+                    <h3>Obsidian Chef</h3>
+                    <p>O aço damasco dobrado 400 vezes. Uma lâmina que absorve a luz e reflete apenas a perfeição do corte. Empunhadura esculpida em ébano maciço com contrapesos em ouro envelhecido.</p>
+                    <span class="price">US$ 4.800</span>
+                    <a href="#contato" class="btn-forge hover-target">Reivindicar Peça</a>
+                </div>
+            </div>
+
+            <div class="product-row reveal">
+                <div class="product-img" style="background-image: url('images/honyaki_fenix_1775849381782.png');"></div>
+                <div class="product-info">
+                    <span class="product-tag">Peça Única</span>
+                    <h3>Honyaki Fênix</h3>
+                    <p>Forjada sob a lua usando métodos ancestrais japoneses. A linha de têmpera (Hamon) desenha chamas eternas no aço carbono bruto. Afiação microscópica.</p>
+                    <span class="price">US$ 7.200</span>
+                    <a href="#contato" class="btn-forge hover-target">Reivindicar Peça</a>
+                </div>
+            </div>
+
+            <div class="product-row reveal">
+                <div class="product-img" style="background-image: url('images/ragnarok_cleaver_1775849401424.png');"></div>
+                <div class="product-info">
+                    <span class="product-tag">Herança Nórdica</span>
+                    <h3>Ragnarök Cleaver</h3>
+                    <p>Inspirada nas lâminas nórdicas ancestrais. Aço carbono 1095 com acabamento acid-etched que revela veios únicos. Empunhadura em nogueira com rebites de bronze envelhecido.</p>
+                    <span class="price">US$ 3.600</span>
+                    <a href="#contato" class="btn-forge hover-target">Reivindicar Peça</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORJA DE LENDAS (Nova Seção para a Imagem Épica) -->
+        <section class="legends" id="lendas">
+            <div class="legends-inner">
+                <h2 class="section-title reveal" style="text-align: center; margin-bottom: 40px;">Forja de Lendas</h2>
+                <p class="legends-desc reveal">Nossa dedicação ultrapassa a cutelaria tradicional. Quando a maestria encontra a alta fantasia, o impossível ganha vida. Peças monumentais esculpidas em aço damasco e carbono brutal, feitas para exibir poder absoluto.</p>
+                
+                <div class="legends-img-wrapper reveal">
+                    <img src="images/epic_swords.png" alt="Espadas Míticas Gêmeas sendo forjadas" loading="lazy">
+                    <div class="legends-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO com background atmosférico -->
+        <section class="contact" id="contato">
+            <div class="contact-bg" style="background-image: url('images/hero_bg_1775851345520.png');"></div>
+            <div class="contact-overlay"></div>
+            <div class="contact-inner">
+                <h2 class="section-title reveal">Encomende sua Lâmina</h2>
+                <p class="contact-desc reveal" style="transition-delay: 0.1s;">Cada peça é forjada sob medida. Descreva sua visão e nós daremos forma ao aço.</p>
+                <form class="contact-form reveal" style="transition-delay: 0.2s;" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Seu Nome" required class="hover-target">
+                        <input type="email" placeholder="Seu E-mail" required class="hover-target">
+                    </div>
+                    <textarea placeholder="Descreva a lâmina dos seus sonhos..." rows="5" required class="hover-target"></textarea>
+                    <button type="submit" class="btn-forge hover-target magnetic">Enviar Solicitação</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>AÇOFORJA</h2>
+                    <p>Forjando legados desde 2011.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#filosofia" class="hover-target">Filosofia</a>
+                    <a href="#processo" class="hover-target">Processo</a>
+                    <a href="#acervo" class="hover-target">Acervo</a>
+                    <a href="#contato" class="hover-target">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="hover-target" aria-label="Instagram">IG</a>
+                    <a href="#" class="hover-target" aria-label="YouTube">YT</a>
+                    <a href="#" class="hover-target" aria-label="Pinterest">PT</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AçoForja. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
